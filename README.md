@@ -1,3 +1,7 @@
+<a href="https://powerbi.microsoft.com/" target="_blank">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+</a>
+
 # Faux-billet
 Détectez des faux billets avec Python
 # Project 12 - OpenClassRoom - Détectez des faux billets avec R ou Python
